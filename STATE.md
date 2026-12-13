@@ -5,9 +5,9 @@
 mid-task, the next one resumes from here. Git history is the fine-grained backup:
 `git log --oneline` tells the story; this file tells the headline.*
 
-**Last updated:** 2026-11-25 (chat session: cranberry-whipped-cream published; pommes purée reworked)
+**Last updated:** 2026-12-12 (chat session: garlic-herb-stuffing published, written for 3)
 
-**Content:** 11 recipes. Since 2026-09-13, from chat sessions: `shakshuka`, `sourdough-grilled-cheese`
+**Content:** 12 recipes. 2026-12-12: `garlic-herb-stuffing` (baked, serves 3, cross-linked with the purée). Since 2026-09-13, from chat sessions: `shakshuka`, `sourdough-grilled-cheese`
 (Parmesan crust on softened butter, no mayo; apple as lead elevation), `cranberry-whipped-cream`.
 `wisconsin-sloppy-joes` lost its onion (per Cody). `garlic-cream-pommes-puree` now uses whole
 milk (Robuchon's original), garlic poached in the milk and riced with the potatoes, a

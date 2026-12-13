@@ -125,6 +125,35 @@
     ]
   },
   {
+    "id": "garlic-herb-stuffing",
+    "title": "Garlic Herb Stuffing",
+    "description": "Classic baked stuffing with butter-softened onion, celery, and plenty of garlic, fresh sage and thyme, and a crisp golden top over a custardy middle.",
+    "tags": [
+      "side",
+      "holiday",
+      "bread",
+      "oven"
+    ],
+    "totalMinutes": 75,
+    "difficulty": "easy",
+    "photo": null,
+    "ingredients": [
+      "crusty white or sourdough loaf",
+      "unsalted butter",
+      "unsalted butter",
+      "medium yellow onion",
+      "celery ribs",
+      "garlic cloves",
+      "fresh sage",
+      "fresh thyme leaves",
+      "fine salt",
+      "black pepper",
+      "chicken stock",
+      "large egg",
+      "fresh parsley"
+    ]
+  },
+  {
     "id": "pan-seared-ribeye",
     "title": "Pan-Seared Ribeye",
     "description": "Butter-basted, dry-brined the night before, rested properly.",

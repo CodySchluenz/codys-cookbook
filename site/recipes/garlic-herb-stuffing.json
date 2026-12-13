@@ -1,0 +1,195 @@
+{
+  "id": "garlic-herb-stuffing",
+  "title": "Garlic Herb Stuffing",
+  "description": "Classic baked stuffing with butter-softened onion, celery, and plenty of garlic, fresh sage and thyme, and a crisp golden top over a custardy middle.",
+  "tags": [
+    "side",
+    "holiday",
+    "bread",
+    "oven"
+  ],
+  "servings": 3,
+  "activeMinutes": 25,
+  "totalMinutes": 75,
+  "difficulty": "easy",
+  "photo": null,
+  "source": "Cody's Claude chat, 2026-12-12",
+  "equipment": [
+    "oven",
+    "8-inch baking dish or an oven-safe 10-inch skillet"
+  ],
+  "ingredientGroups": [
+    {
+      "name": "Bread",
+      "items": [
+        {
+          "qty": 8,
+          "unit": "oz",
+          "item": "crusty white or sourdough loaf",
+          "note": "about 6 cups of 1-inch cubes",
+          "id": "bread"
+        }
+      ]
+    },
+    {
+      "name": "Aromatics",
+      "items": [
+        {
+          "qty": 4,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "for cooking the vegetables",
+          "id": "butter"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "for the dish and the top",
+          "id": "dish-butter"
+        },
+        {
+          "qty": 1,
+          "unit": null,
+          "item": "medium yellow onion",
+          "note": "diced",
+          "id": "onion"
+        },
+        {
+          "qty": 2,
+          "unit": null,
+          "item": "celery ribs",
+          "note": "diced",
+          "id": "celery"
+        },
+        {
+          "qty": 6,
+          "unit": null,
+          "item": "garlic cloves",
+          "note": "minced",
+          "id": "garlic"
+        },
+        {
+          "qty": 1,
+          "unit": "tbsp",
+          "item": "fresh sage",
+          "note": "finely chopped",
+          "id": "sage"
+        },
+        {
+          "qty": 2,
+          "unit": "tsp",
+          "item": "fresh thyme leaves",
+          "id": "thyme"
+        },
+        {
+          "qty": 0.75,
+          "unit": "tsp",
+          "item": "fine salt",
+          "id": "salt"
+        },
+        {
+          "qty": 0.5,
+          "unit": "tsp",
+          "item": "black pepper",
+          "id": "pepper"
+        }
+      ]
+    },
+    {
+      "name": "Binder",
+      "items": [
+        {
+          "qty": 1.25,
+          "unit": "cups",
+          "item": "chicken stock",
+          "note": "low-sodium",
+          "id": "stock"
+        },
+        {
+          "qty": 1,
+          "unit": null,
+          "item": "large egg",
+          "id": "egg"
+        },
+        {
+          "qty": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "chopped",
+          "id": "parsley"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 300°F. Cut {bread} into 1-inch cubes, spread them on a sheet pan, and bake until dry and lightly crisp but not browned, 15 to 20 minutes. Raise the oven to 375°F.",
+      "minutes": 18,
+      "why": "Dry bread soaks up stock and holds its shape; fresh bread turns to paste. If your bread is already a day or two stale, it still benefits from this step."
+    },
+    {
+      "text": "Melt {butter} in a 10-inch skillet over medium-low (4 out of 10 on your All-Clad). Add {onion} and {celery} with a pinch of the salt and cook, stirring now and then, until soft and translucent but not browned, 8 to 10 minutes.",
+      "minutes": 9,
+      "why": "Gentle heat softens the vegetables into sweetness. Browning them would make the stuffing taste toasted and bitter instead of savory."
+    },
+    {
+      "text": "Add {garlic}, {sage}, and {thyme} and cook 1 to 2 minutes, until the garlic smells sweet. Take the pan off the heat.",
+      "minutes": 2,
+      "why": "The herbs bloom in the hot butter, and that flavored butter coats every cube of bread. Pull it before the garlic colors, or it turns bitter."
+    },
+    {
+      "text": "Whisk {stock}, {egg}, the remaining salt ({salt} total), and {pepper} in a large bowl.",
+      "why": "The egg sets in the oven and binds the stuffing so it holds together when you scoop it, instead of falling apart into loose croutons."
+    },
+    {
+      "text": "Add the dried bread, the vegetables with all their butter, and {parsley} to the bowl. Fold gently until every cube is moistened, then let it sit 10 minutes. Press a cube: it should be soft through, not dry in the center. If the bread still looks dry, add more stock 2 tbsp at a time.",
+      "minutes": 10,
+      "why": "The rest lets the bread absorb the liquid evenly, so you don't end up with soggy edges and a dry middle."
+    },
+    {
+      "text": "Butter an 8-inch baking dish or the skillet you used with some of {dish-butter}. Spread the stuffing in loosely, without packing it down, and dot the top with the rest of that butter.",
+      "why": "A loosely filled dish lets heat move through it, giving you a fluffy middle and a crisp top. Packed stuffing bakes up dense and heavy."
+    },
+    {
+      "text": "Cover with foil and bake at 375°F for 20 minutes. Uncover and bake until the top is deep golden and crisp, 20 to 25 minutes more.",
+      "minutes": 20,
+      "why": "Covered, the stuffing steams and sets through. Uncovered, the top dries and browns into the crunchy layer everyone fights over."
+    },
+    {
+      "text": "Rest 5 minutes before serving.",
+      "minutes": 5
+    }
+  ],
+  "notes": [
+    {
+      "title": "Make-ahead",
+      "body": "Assemble through the baking-dish step up to 1 day ahead, cover, and refrigerate. Let it sit out 30 minutes before baking, and add about 10 minutes to the covered bake."
+    },
+    {
+      "title": "Dried herbs",
+      "body": "If fresh herbs aren't available, use 1 tsp dried sage and ¾ tsp dried thyme, added with the garlic."
+    }
+  ],
+  "plating": "Scoop straight from the dish so every portion gets some of the crisp top. Scatter a little chopped parsley over it for color.",
+  "elevations": [
+    "Brown ½ lb of breakfast sausage or Italian sausage in the skillet first, then cook the vegetables in its fat with the butter.",
+    "Fold in a tart apple, diced, with the onion and celery for sweet-tart bites.",
+    "Toasted pecans, roughly chopped, folded in before baking for crunch."
+  ],
+  "pairings": [
+    "roast chicken or turkey",
+    "gravy",
+    "cranberry sauce"
+  ],
+  "pairsWith": [
+    "garlic-cream-pommes-puree"
+  ],
+  "variations": [],
+  "changelog": [
+    {
+      "date": "2026-12-12",
+      "note": "Created from chat, written for 3 people."
+    }
+  ]
+}
